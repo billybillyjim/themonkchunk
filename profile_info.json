@@ -1,7 +1,7 @@
 {
   "profile": "OXNNqtET",
   "baselineAt": "2026-09-30T20:09:22.981778+00:00",
-  "updatedAt": "2026-12-08T04:55:20.796339+00:00",
+  "updatedAt": "2026-12-09T04:55:20.785958+00:00",
   "entries": [
     {
       "plugin": "loottracker",
@@ -21,7 +21,7 @@
     {
       "plugin": "loottracker",
       "key": "drops_NPC_Dwarf",
-      "value": "{\"type\":\"NPC\",\"name\":\"Dwarf\",\"kills\":18043,\"first\":1710287111135,\"last\":1796677908710,\"drops\":[526,18043,440,593,438,444,1265,1822,2349,997,995,40036,1139,559,2347,1370,2351,449,562,1050,1363,145,877,6029,23182,193,561,1074,436,428,453,254,1375,298,1619,11,1621,16,1623,29,1617,3,1462,5,987,2]}"
+      "value": "{\"type\":\"NPC\",\"name\":\"Dwarf\",\"kills\":18071,\"first\":1710287111135,\"last\":1796747530129,\"drops\":[526,18071,440,595,438,446,1265,1826,2349,998,995,40066,1139,560,2347,1371,2351,449,562,1050,1363,145,877,6045,23182,193,561,1074,436,430,453,256,1375,298,1619,11,1621,16,1623,29,1617,3,1462,5,987,2]}"
     },
     {
       "plugin": "loottracker",
@@ -41,7 +41,7 @@
     {
       "plugin": "loottracker",
       "key": "drops_NPC_Gourmet impling",
-      "value": "{\"type\":\"NPC\",\"name\":\"Gourmet impling\",\"kills\":65,\"first\":1750806015408,\"last\":1796658699659,\"drops\":[3145,2,365,5,5970,6,5406,3,5004,9,1897,11,361,9,2007,10,3505,1,5755,1,2327,3,2011,5,374,3,10137,5]}"
+      "value": "{\"type\":\"NPC\",\"name\":\"Gourmet impling\",\"kills\":66,\"first\":1750806015408,\"last\":1796746029368,\"drops\":[3145,2,365,5,5970,7,5406,3,5004,9,1897,11,361,9,2007,10,3505,1,5755,1,2327,3,2011,5,374,3,10137,5]}"
     },
     {
       "plugin": "loottracker",
@@ -86,12 +86,12 @@
     {
       "plugin": "ultimatestattracker",
       "key": "attacksBlocked",
-      "value": "47563"
+      "value": "47604"
     },
     {
       "plugin": "ultimatestattracker",
       "key": "attacksMissed",
-      "value": "6647"
+      "value": "6651"
     },
     {
       "plugin": "ultimatestattracker",
@@ -111,7 +111,7 @@
     {
       "plugin": "ultimatestattracker",
       "key": "bonesBuried",
-      "value": "30126"
+      "value": "30152"
     },
     {
       "plugin": "ultimatestattracker",
@@ -131,12 +131,12 @@
     {
       "plugin": "ultimatestattracker",
       "key": "damageDone",
-      "value": "462558"
+      "value": "462912"
     },
     {
       "plugin": "ultimatestattracker",
       "key": "damageReceived",
-      "value": "2823"
+      "value": "2828"
     },
     {
       "plugin": "ultimatestattracker",
@@ -156,7 +156,7 @@
     {
       "plugin": "ultimatestattracker",
       "key": "hpRegen",
-      "value": "2702"
+      "value": "2707"
     },
     {
       "plugin": "ultimatestattracker",
@@ -171,12 +171,12 @@
     {
       "plugin": "ultimatestattracker",
       "key": "implingsCaught",
-      "value": "131"
+      "value": "132"
     },
     {
       "plugin": "ultimatestattracker",
       "key": "itemsDropped",
-      "value": "205"
+      "value": "206"
     },
     {
       "plugin": "ultimatestattracker",
@@ -211,7 +211,7 @@
     {
       "plugin": "ultimatestattracker",
       "key": "tilesWalked",
-      "value": "15633"
+      "value": "15860"
     },
     {
       "plugin": "ultimatestattracker",
@@ -231,7 +231,7 @@
     {
       "plugin": "xpTracker",
       "key": "state",
-      "value": "{\"skills\":{\"ATTACK\":{\"s\":862332,\"br\":0,\"ar\":7660,\"t\":17714320},\"HITPOINTS\":{\"s\":4650993,\"br\":0,\"ar\":2541,\"t\":17714320},\"PRAYER\":{\"s\":1004309,\"br\":0,\"ar\":651,\"t\":17713086},\"HUNTER\":{\"s\":190218,\"br\":0,\"ar\":1144,\"t\":17710627},\"MAGIC\":{\"s\":15740,\"br\":0,\"ar\":31,\"t\":14260161}},\"compactViewSkills\":[],\"overall\":{\"s\":19900004,\"br\":0,\"ar\":29373,\"t\":17714320}}"
+      "value": "{\"skills\":{\"ATTACK\":{\"s\":869992,\"br\":0,\"ar\":1472,\"t\":4701722},\"HITPOINTS\":{\"s\":4653534,\"br\":0,\"ar\":489,\"t\":4701722},\"PRAYER\":{\"s\":1004960,\"br\":0,\"ar\":117,\"t\":4688263},\"HUNTER\":{\"s\":191362,\"br\":0,\"ar\":24,\"t\":3552897}},\"compactViewSkills\":[],\"overall\":{\"s\":19929377,\"br\":0,\"ar\":2102,\"t\":4701722}}"
     }
   ],
   "changes": [
@@ -4294,6 +4294,90 @@
       "key": "state",
       "before": "{\"skills\":{\"ATTACK\":{\"s\":857156,\"br\":0,\"ar\":1996,\"t\":2433831},\"HITPOINTS\":{\"s\":4649275,\"br\":0,\"ar\":662,\"t\":2433831},\"PRAYER\":{\"s\":1003873,\"br\":0,\"ar\":171,\"t\":2432597},\"HUNTER\":{\"s\":189378,\"br\":0,\"ar\":560,\"t\":2430138}},\"compactViewSkills\":[],\"overall\":{\"s\":19900004,\"br\":0,\"ar\":12565,\"t\":2433831}}",
       "after": "{\"skills\":{\"ATTACK\":{\"s\":862332,\"br\":0,\"ar\":7660,\"t\":17714320},\"HITPOINTS\":{\"s\":4650993,\"br\":0,\"ar\":2541,\"t\":17714320},\"PRAYER\":{\"s\":1004309,\"br\":0,\"ar\":651,\"t\":17713086},\"HUNTER\":{\"s\":190218,\"br\":0,\"ar\":1144,\"t\":17710627},\"MAGIC\":{\"s\":15740,\"br\":0,\"ar\":31,\"t\":14260161}},\"compactViewSkills\":[],\"overall\":{\"s\":19900004,\"br\":0,\"ar\":29373,\"t\":17714320}}"
+    },
+    {
+      "at": "2026-12-09T04:55:20.785958+00:00",
+      "plugin": "loottracker",
+      "key": "drops_NPC_Dwarf",
+      "before": "{\"type\":\"NPC\",\"name\":\"Dwarf\",\"kills\":18043,\"first\":1710287111135,\"last\":1796677908710,\"drops\":[526,18043,440,593,438,444,1265,1822,2349,997,995,40036,1139,559,2347,1370,2351,449,562,1050,1363,145,877,6029,23182,193,561,1074,436,428,453,254,1375,298,1619,11,1621,16,1623,29,1617,3,1462,5,987,2]}",
+      "after": "{\"type\":\"NPC\",\"name\":\"Dwarf\",\"kills\":18071,\"first\":1710287111135,\"last\":1796747530129,\"drops\":[526,18071,440,595,438,446,1265,1826,2349,998,995,40066,1139,560,2347,1371,2351,449,562,1050,1363,145,877,6045,23182,193,561,1074,436,430,453,256,1375,298,1619,11,1621,16,1623,29,1617,3,1462,5,987,2]}"
+    },
+    {
+      "at": "2026-12-09T04:55:20.785958+00:00",
+      "plugin": "loottracker",
+      "key": "drops_NPC_Gourmet impling",
+      "before": "{\"type\":\"NPC\",\"name\":\"Gourmet impling\",\"kills\":65,\"first\":1750806015408,\"last\":1796658699659,\"drops\":[3145,2,365,5,5970,6,5406,3,5004,9,1897,11,361,9,2007,10,3505,1,5755,1,2327,3,2011,5,374,3,10137,5]}",
+      "after": "{\"type\":\"NPC\",\"name\":\"Gourmet impling\",\"kills\":66,\"first\":1750806015408,\"last\":1796746029368,\"drops\":[3145,2,365,5,5970,7,5406,3,5004,9,1897,11,361,9,2007,10,3505,1,5755,1,2327,3,2011,5,374,3,10137,5]}"
+    },
+    {
+      "at": "2026-12-09T04:55:20.785958+00:00",
+      "plugin": "ultimatestattracker",
+      "key": "attacksBlocked",
+      "before": "47563",
+      "after": "47604"
+    },
+    {
+      "at": "2026-12-09T04:55:20.785958+00:00",
+      "plugin": "ultimatestattracker",
+      "key": "attacksMissed",
+      "before": "6647",
+      "after": "6651"
+    },
+    {
+      "at": "2026-12-09T04:55:20.785958+00:00",
+      "plugin": "ultimatestattracker",
+      "key": "bonesBuried",
+      "before": "30126",
+      "after": "30152"
+    },
+    {
+      "at": "2026-12-09T04:55:20.785958+00:00",
+      "plugin": "ultimatestattracker",
+      "key": "damageDone",
+      "before": "462558",
+      "after": "462912"
+    },
+    {
+      "at": "2026-12-09T04:55:20.785958+00:00",
+      "plugin": "ultimatestattracker",
+      "key": "damageReceived",
+      "before": "2823",
+      "after": "2828"
+    },
+    {
+      "at": "2026-12-09T04:55:20.785958+00:00",
+      "plugin": "ultimatestattracker",
+      "key": "hpRegen",
+      "before": "2702",
+      "after": "2707"
+    },
+    {
+      "at": "2026-12-09T04:55:20.785958+00:00",
+      "plugin": "ultimatestattracker",
+      "key": "implingsCaught",
+      "before": "131",
+      "after": "132"
+    },
+    {
+      "at": "2026-12-09T04:55:20.785958+00:00",
+      "plugin": "ultimatestattracker",
+      "key": "itemsDropped",
+      "before": "205",
+      "after": "206"
+    },
+    {
+      "at": "2026-12-09T04:55:20.785958+00:00",
+      "plugin": "ultimatestattracker",
+      "key": "tilesWalked",
+      "before": "15633",
+      "after": "15860"
+    },
+    {
+      "at": "2026-12-09T04:55:20.785958+00:00",
+      "plugin": "xpTracker",
+      "key": "state",
+      "before": "{\"skills\":{\"ATTACK\":{\"s\":862332,\"br\":0,\"ar\":7660,\"t\":17714320},\"HITPOINTS\":{\"s\":4650993,\"br\":0,\"ar\":2541,\"t\":17714320},\"PRAYER\":{\"s\":1004309,\"br\":0,\"ar\":651,\"t\":17713086},\"HUNTER\":{\"s\":190218,\"br\":0,\"ar\":1144,\"t\":17710627},\"MAGIC\":{\"s\":15740,\"br\":0,\"ar\":31,\"t\":14260161}},\"compactViewSkills\":[],\"overall\":{\"s\":19900004,\"br\":0,\"ar\":29373,\"t\":17714320}}",
+      "after": "{\"skills\":{\"ATTACK\":{\"s\":869992,\"br\":0,\"ar\":1472,\"t\":4701722},\"HITPOINTS\":{\"s\":4653534,\"br\":0,\"ar\":489,\"t\":4701722},\"PRAYER\":{\"s\":1004960,\"br\":0,\"ar\":117,\"t\":4688263},\"HUNTER\":{\"s\":191362,\"br\":0,\"ar\":24,\"t\":3552897}},\"compactViewSkills\":[],\"overall\":{\"s\":19929377,\"br\":0,\"ar\":2102,\"t\":4701722}}"
     }
   ]
 }
