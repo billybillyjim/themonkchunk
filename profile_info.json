@@ -1,7 +1,7 @@
 {
   "profile": "OXNNqtET",
   "baselineAt": "2026-09-30T20:09:22.981778+00:00",
-  "updatedAt": "2026-12-11T04:55:21.104262+00:00",
+  "updatedAt": "2026-12-13T04:55:20.714932+00:00",
   "entries": [
     {
       "plugin": "loottracker",
@@ -31,7 +31,7 @@
     {
       "plugin": "loottracker",
       "key": "drops_NPC_Essence impling",
-      "value": "{\"type\":\"NPC\",\"name\":\"Essence impling\",\"kills\":40,\"first\":1778331156488,\"last\":1796321436492,\"drops\":[558,125,562,20,564,12,556,180,4694,4,7937,20,554,300,565,7,555,90,1448,6,4699,4,4698,4,559,28]}"
+      "value": "{\"type\":\"NPC\",\"name\":\"Essence impling\",\"kills\":41,\"first\":1778331156488,\"last\":1797111611884,\"drops\":[558,125,562,20,564,16,556,180,4694,4,7937,20,554,300,565,7,555,90,1448,6,4699,4,4698,4,559,28]}"
     },
     {
       "plugin": "loottracker",
@@ -171,17 +171,17 @@
     {
       "plugin": "ultimatestattracker",
       "key": "implingsCaught",
-      "value": "134"
+      "value": "135"
     },
     {
       "plugin": "ultimatestattracker",
       "key": "itemsDropped",
-      "value": "209"
+      "value": "211"
     },
     {
       "plugin": "ultimatestattracker",
       "key": "itemsEquipped",
-      "value": "1"
+      "value": "2"
     },
     {
       "plugin": "ultimatestattracker",
@@ -206,7 +206,7 @@
     {
       "plugin": "ultimatestattracker",
       "key": "tilesRan",
-      "value": "136982"
+      "value": "137028"
     },
     {
       "plugin": "ultimatestattracker",
@@ -231,7 +231,7 @@
     {
       "plugin": "xpTracker",
       "key": "state",
-      "value": "{\"skills\":{\"ATTACK\":{\"s\":882716,\"br\":0,\"ar\":21100,\"t\":19919051},\"HITPOINTS\":{\"s\":4657755,\"br\":0,\"ar\":7001,\"t\":19919051},\"PRAYER\":{\"s\":1006005,\"br\":0,\"ar\":1769,\"t\":19917848},\"HUNTER\":{\"s\":191408,\"br\":0,\"ar\":51,\"t\":15942641}},\"compactViewSkills\":[],\"overall\":{\"s\":19931479,\"br\":0,\"ar\":45855,\"t\":19919051}}"
+      "value": "{\"skills\":{\"ATTACK\":{\"s\":892584,\"br\":0,\"ar\":21100,\"t\":28154803},\"HITPOINTS\":{\"s\":4661029,\"br\":0,\"ar\":7001,\"t\":28154803},\"PRAYER\":{\"s\":1006838,\"br\":0,\"ar\":1769,\"t\":28153600},\"HUNTER\":{\"s\":191408,\"br\":0,\"ar\":80,\"t\":24178393}},\"compactViewSkills\":[],\"overall\":{\"s\":19931479,\"br\":0,\"ar\":59859,\"t\":28154803}}"
     }
   ],
   "changes": [
@@ -4497,6 +4497,48 @@
       "key": "state",
       "before": "{\"skills\":{\"ATTACK\":{\"s\":869992,\"br\":0,\"ar\":1472,\"t\":4701722},\"HITPOINTS\":{\"s\":4653534,\"br\":0,\"ar\":489,\"t\":4701722},\"PRAYER\":{\"s\":1004960,\"br\":0,\"ar\":117,\"t\":4688263},\"HUNTER\":{\"s\":191362,\"br\":0,\"ar\":24,\"t\":3552897}},\"compactViewSkills\":[],\"overall\":{\"s\":19929377,\"br\":0,\"ar\":2102,\"t\":4701722}}",
       "after": "{\"skills\":{\"ATTACK\":{\"s\":882716,\"br\":0,\"ar\":21100,\"t\":19919051},\"HITPOINTS\":{\"s\":4657755,\"br\":0,\"ar\":7001,\"t\":19919051},\"PRAYER\":{\"s\":1006005,\"br\":0,\"ar\":1769,\"t\":19917848},\"HUNTER\":{\"s\":191408,\"br\":0,\"ar\":51,\"t\":15942641}},\"compactViewSkills\":[],\"overall\":{\"s\":19931479,\"br\":0,\"ar\":45855,\"t\":19919051}}"
+    },
+    {
+      "at": "2026-12-13T04:55:20.714932+00:00",
+      "plugin": "loottracker",
+      "key": "drops_NPC_Essence impling",
+      "before": "{\"type\":\"NPC\",\"name\":\"Essence impling\",\"kills\":40,\"first\":1778331156488,\"last\":1796321436492,\"drops\":[558,125,562,20,564,12,556,180,4694,4,7937,20,554,300,565,7,555,90,1448,6,4699,4,4698,4,559,28]}",
+      "after": "{\"type\":\"NPC\",\"name\":\"Essence impling\",\"kills\":41,\"first\":1778331156488,\"last\":1797111611884,\"drops\":[558,125,562,20,564,16,556,180,4694,4,7937,20,554,300,565,7,555,90,1448,6,4699,4,4698,4,559,28]}"
+    },
+    {
+      "at": "2026-12-13T04:55:20.714932+00:00",
+      "plugin": "ultimatestattracker",
+      "key": "implingsCaught",
+      "before": "134",
+      "after": "135"
+    },
+    {
+      "at": "2026-12-13T04:55:20.714932+00:00",
+      "plugin": "ultimatestattracker",
+      "key": "itemsDropped",
+      "before": "209",
+      "after": "211"
+    },
+    {
+      "at": "2026-12-13T04:55:20.714932+00:00",
+      "plugin": "ultimatestattracker",
+      "key": "itemsEquipped",
+      "before": "1",
+      "after": "2"
+    },
+    {
+      "at": "2026-12-13T04:55:20.714932+00:00",
+      "plugin": "ultimatestattracker",
+      "key": "tilesRan",
+      "before": "136982",
+      "after": "137028"
+    },
+    {
+      "at": "2026-12-13T04:55:20.714932+00:00",
+      "plugin": "xpTracker",
+      "key": "state",
+      "before": "{\"skills\":{\"ATTACK\":{\"s\":882716,\"br\":0,\"ar\":21100,\"t\":19919051},\"HITPOINTS\":{\"s\":4657755,\"br\":0,\"ar\":7001,\"t\":19919051},\"PRAYER\":{\"s\":1006005,\"br\":0,\"ar\":1769,\"t\":19917848},\"HUNTER\":{\"s\":191408,\"br\":0,\"ar\":51,\"t\":15942641}},\"compactViewSkills\":[],\"overall\":{\"s\":19931479,\"br\":0,\"ar\":45855,\"t\":19919051}}",
+      "after": "{\"skills\":{\"ATTACK\":{\"s\":892584,\"br\":0,\"ar\":21100,\"t\":28154803},\"HITPOINTS\":{\"s\":4661029,\"br\":0,\"ar\":7001,\"t\":28154803},\"PRAYER\":{\"s\":1006838,\"br\":0,\"ar\":1769,\"t\":28153600},\"HUNTER\":{\"s\":191408,\"br\":0,\"ar\":80,\"t\":24178393}},\"compactViewSkills\":[],\"overall\":{\"s\":19931479,\"br\":0,\"ar\":59859,\"t\":28154803}}"
     }
   ]
 }
