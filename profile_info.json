@@ -1,7 +1,7 @@
 {
   "profile": "OXNNqtET",
   "baselineAt": "2026-09-30T20:09:22.981778+00:00",
-  "updatedAt": "2026-12-13T04:55:20.714932+00:00",
+  "updatedAt": "2026-12-14T04:55:21.020907+00:00",
   "entries": [
     {
       "plugin": "loottracker",
@@ -146,17 +146,17 @@
     {
       "plugin": "ultimatestattracker",
       "key": "foodBurned",
-      "value": "4"
+      "value": "5"
     },
     {
       "plugin": "ultimatestattracker",
       "key": "foodEaten",
-      "value": "61"
+      "value": "63"
     },
     {
       "plugin": "ultimatestattracker",
       "key": "hpRegen",
-      "value": "2750"
+      "value": "2752"
     },
     {
       "plugin": "ultimatestattracker",
@@ -176,7 +176,7 @@
     {
       "plugin": "ultimatestattracker",
       "key": "itemsDropped",
-      "value": "211"
+      "value": "212"
     },
     {
       "plugin": "ultimatestattracker",
@@ -187,6 +187,11 @@
       "plugin": "ultimatestattracker",
       "key": "itemsExamined",
       "value": "37"
+    },
+    {
+      "plugin": "ultimatestattracker",
+      "key": "laddersStairsClimbed",
+      "value": "1"
     },
     {
       "plugin": "ultimatestattracker",
@@ -206,7 +211,7 @@
     {
       "plugin": "ultimatestattracker",
       "key": "tilesRan",
-      "value": "137028"
+      "value": "137103"
     },
     {
       "plugin": "ultimatestattracker",
@@ -231,7 +236,7 @@
     {
       "plugin": "xpTracker",
       "key": "state",
-      "value": "{\"skills\":{\"ATTACK\":{\"s\":892584,\"br\":0,\"ar\":21100,\"t\":28154803},\"HITPOINTS\":{\"s\":4661029,\"br\":0,\"ar\":7001,\"t\":28154803},\"PRAYER\":{\"s\":1006838,\"br\":0,\"ar\":1769,\"t\":28153600},\"HUNTER\":{\"s\":191408,\"br\":0,\"ar\":80,\"t\":24178393}},\"compactViewSkills\":[],\"overall\":{\"s\":19931479,\"br\":0,\"ar\":59859,\"t\":28154803}}"
+      "value": "{\"skills\":{\"ATTACK\":{\"s\":908292,\"br\":0,\"ar\":21100,\"t\":30853191},\"HITPOINTS\":{\"s\":4666240,\"br\":0,\"ar\":7001,\"t\":30853191},\"PRAYER\":{\"s\":1008153,\"br\":0,\"ar\":1769,\"t\":30851988},\"HUNTER\":{\"s\":191408,\"br\":0,\"ar\":80,\"t\":26876781},\"COOKING\":{\"s\":1810,\"br\":0,\"ar\":60,\"t\":2634413}},\"compactViewSkills\":[],\"overall\":{\"s\":19931479,\"br\":0,\"ar\":79528,\"t\":30853191}}"
     }
   ],
   "changes": [
@@ -4539,6 +4544,55 @@
       "key": "state",
       "before": "{\"skills\":{\"ATTACK\":{\"s\":882716,\"br\":0,\"ar\":21100,\"t\":19919051},\"HITPOINTS\":{\"s\":4657755,\"br\":0,\"ar\":7001,\"t\":19919051},\"PRAYER\":{\"s\":1006005,\"br\":0,\"ar\":1769,\"t\":19917848},\"HUNTER\":{\"s\":191408,\"br\":0,\"ar\":51,\"t\":15942641}},\"compactViewSkills\":[],\"overall\":{\"s\":19931479,\"br\":0,\"ar\":45855,\"t\":19919051}}",
       "after": "{\"skills\":{\"ATTACK\":{\"s\":892584,\"br\":0,\"ar\":21100,\"t\":28154803},\"HITPOINTS\":{\"s\":4661029,\"br\":0,\"ar\":7001,\"t\":28154803},\"PRAYER\":{\"s\":1006838,\"br\":0,\"ar\":1769,\"t\":28153600},\"HUNTER\":{\"s\":191408,\"br\":0,\"ar\":80,\"t\":24178393}},\"compactViewSkills\":[],\"overall\":{\"s\":19931479,\"br\":0,\"ar\":59859,\"t\":28154803}}"
+    },
+    {
+      "at": "2026-12-14T04:55:21.020907+00:00",
+      "plugin": "ultimatestattracker",
+      "key": "foodBurned",
+      "before": "4",
+      "after": "5"
+    },
+    {
+      "at": "2026-12-14T04:55:21.020907+00:00",
+      "plugin": "ultimatestattracker",
+      "key": "foodEaten",
+      "before": "61",
+      "after": "63"
+    },
+    {
+      "at": "2026-12-14T04:55:21.020907+00:00",
+      "plugin": "ultimatestattracker",
+      "key": "hpRegen",
+      "before": "2750",
+      "after": "2752"
+    },
+    {
+      "at": "2026-12-14T04:55:21.020907+00:00",
+      "plugin": "ultimatestattracker",
+      "key": "itemsDropped",
+      "before": "211",
+      "after": "212"
+    },
+    {
+      "at": "2026-12-14T04:55:21.020907+00:00",
+      "plugin": "ultimatestattracker",
+      "key": "laddersStairsClimbed",
+      "before": null,
+      "after": "1"
+    },
+    {
+      "at": "2026-12-14T04:55:21.020907+00:00",
+      "plugin": "ultimatestattracker",
+      "key": "tilesRan",
+      "before": "137028",
+      "after": "137103"
+    },
+    {
+      "at": "2026-12-14T04:55:21.020907+00:00",
+      "plugin": "xpTracker",
+      "key": "state",
+      "before": "{\"skills\":{\"ATTACK\":{\"s\":892584,\"br\":0,\"ar\":21100,\"t\":28154803},\"HITPOINTS\":{\"s\":4661029,\"br\":0,\"ar\":7001,\"t\":28154803},\"PRAYER\":{\"s\":1006838,\"br\":0,\"ar\":1769,\"t\":28153600},\"HUNTER\":{\"s\":191408,\"br\":0,\"ar\":80,\"t\":24178393}},\"compactViewSkills\":[],\"overall\":{\"s\":19931479,\"br\":0,\"ar\":59859,\"t\":28154803}}",
+      "after": "{\"skills\":{\"ATTACK\":{\"s\":908292,\"br\":0,\"ar\":21100,\"t\":30853191},\"HITPOINTS\":{\"s\":4666240,\"br\":0,\"ar\":7001,\"t\":30853191},\"PRAYER\":{\"s\":1008153,\"br\":0,\"ar\":1769,\"t\":30851988},\"HUNTER\":{\"s\":191408,\"br\":0,\"ar\":80,\"t\":26876781},\"COOKING\":{\"s\":1810,\"br\":0,\"ar\":60,\"t\":2634413}},\"compactViewSkills\":[],\"overall\":{\"s\":19931479,\"br\":0,\"ar\":79528,\"t\":30853191}}"
     }
   ]
 }
