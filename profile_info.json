@@ -1,7 +1,7 @@
 {
   "profile": "OXNNqtET",
   "baselineAt": "2026-09-30T20:09:22.981778+00:00",
-  "updatedAt": "2026-12-14T04:55:21.020907+00:00",
+  "updatedAt": "2026-12-15T04:55:20.780476+00:00",
   "entries": [
     {
       "plugin": "loottracker",
@@ -11,17 +11,17 @@
     {
       "plugin": "loottracker",
       "key": "drops_NPC_Baby impling",
-      "value": "{\"type\":\"NPC\",\"name\":\"Baby impling\",\"kills\":41,\"first\":1747260531815,\"last\":1791489518907,\"drops\":[1759,2,1755,7,1733,3,1734,4,319,9,2347,9,1985,2,23182,3,1438,1,7170,2,401,1,1761,1]}"
+      "value": "{\"type\":\"NPC\",\"name\":\"Baby impling\",\"kills\":42,\"first\":1747260531815,\"last\":1797268523423,\"drops\":[1759,2,1755,7,1733,3,1734,5,319,9,2347,9,1985,2,23182,3,1438,1,7170,2,401,1,1761,1]}"
     },
     {
       "plugin": "loottracker",
       "key": "drops_NPC_Black Guard",
-      "value": "{\"type\":\"NPC\",\"name\":\"Black Guard\",\"kills\":1,\"first\":1796143205857,\"last\":1796143205857,\"drops\":[526,1,438,1]}"
+      "value": "{\"type\":\"NPC\",\"name\":\"Black Guard\",\"kills\":2,\"first\":1796143205857,\"last\":1797268523423,\"drops\":[526,2,438,1,1265,1]}"
     },
     {
       "plugin": "loottracker",
       "key": "drops_NPC_Dwarf",
-      "value": "{\"type\":\"NPC\",\"name\":\"Dwarf\",\"kills\":18458,\"first\":1710287111135,\"last\":1796935501823,\"drops\":[526,18458,440,607,438,452,1265,1867,2349,1015,995,40974,1139,568,2347,1401,2351,460,562,1076,1363,148,877,6200,23182,200,561,1086,436,441,453,261,1375,306,1619,11,1621,16,1623,30,1617,3,1462,5,987,2]}"
+      "value": "{\"type\":\"NPC\",\"name\":\"Dwarf\",\"kills\":18866,\"first\":1710287111135,\"last\":1797285033862,\"drops\":[526,18866,440,618,438,466,1265,1918,2349,1035,995,41660,1139,579,2347,1432,2351,473,562,1094,1363,150,877,6395,23182,202,561,1112,436,449,453,264,1375,309,1619,11,1621,17,1623,31,1617,3,1462,5,987,2]}"
     },
     {
       "plugin": "loottracker",
@@ -46,12 +46,12 @@
     {
       "plugin": "loottracker",
       "key": "drops_NPC_Guard",
-      "value": "{\"type\":\"NPC\",\"name\":\"Guard\",\"kills\":53,\"first\":1792157370583,\"last\":1796934001010,\"drops\":[526,53]}"
+      "value": "{\"type\":\"NPC\",\"name\":\"Guard\",\"kills\":54,\"first\":1792157370583,\"last\":1797268523423,\"drops\":[526,54]}"
     },
     {
       "plugin": "loottracker",
       "key": "drops_NPC_Imp",
-      "value": "{\"type\":\"NPC\",\"name\":\"Imp\",\"kills\":1963,\"first\":1710372627372,\"last\":1796913589380,\"drops\":[25766,1963,1949,32,1944,79,579,130,1472,77,1474,82,590,80,1759,115,753,57,1925,63,592,89,2146,56,2142,13,1965,30,1476,81,2307,26,1735,62,2138,67,1470,82,2311,63,2347,140,1933,21,1448,109,1929,27,434,60,1935,27,1931,27,877,130,1947,55,13453,68,1937,23,195,20,956,25,2309,15]}"
+      "value": "{\"type\":\"NPC\",\"name\":\"Imp\",\"kills\":1967,\"first\":1710372627372,\"last\":1797279030715,\"drops\":[25766,1967,1949,32,1944,79,579,131,1472,77,1474,82,590,80,1759,116,753,57,1925,63,592,89,2146,56,2142,13,1965,30,1476,81,2307,26,1735,62,2138,68,1470,82,2311,63,2347,141,1933,21,1448,109,1929,27,434,60,1935,27,1931,27,877,130,1947,55,13453,69,1937,23,195,20,956,25,2309,15]}"
     },
     {
       "plugin": "loottracker",
@@ -71,7 +71,7 @@
     {
       "plugin": "loottracker",
       "key": "drops_NPC_Young impling",
-      "value": "{\"type\":\"NPC\",\"name\":\"Young impling\",\"kills\":61,\"first\":1747256929979,\"last\":1796509269957,\"drops\":[453,6,1353,11,361,10,7936,7,2293,8,7178,1,247,1,1539,25,1157,1,1901,4,2359,1,231,1,133,1,1777,2,23182,3,1523,2,2695,1]}"
+      "value": "{\"type\":\"NPC\",\"name\":\"Young impling\",\"kills\":64,\"first\":1747256929979,\"last\":1797279631019,\"drops\":[453,6,1353,11,361,10,7936,8,2293,8,7178,1,247,1,1539,30,1157,1,1901,4,2359,1,231,1,133,1,1777,2,23182,3,1523,2,2695,1,855,1]}"
     },
     {
       "plugin": "ultimatestattracker",
@@ -81,17 +81,17 @@
     {
       "plugin": "ultimatestattracker",
       "key": "ashesScattered",
-      "value": "421"
+      "value": "425"
     },
     {
       "plugin": "ultimatestattracker",
       "key": "attacksBlocked",
-      "value": "48177"
+      "value": "48755"
     },
     {
       "plugin": "ultimatestattracker",
       "key": "attacksMissed",
-      "value": "6736"
+      "value": "6829"
     },
     {
       "plugin": "ultimatestattracker",
@@ -111,7 +111,7 @@
     {
       "plugin": "ultimatestattracker",
       "key": "bonesBuried",
-      "value": "30543"
+      "value": "30951"
     },
     {
       "plugin": "ultimatestattracker",
@@ -131,12 +131,12 @@
     {
       "plugin": "ultimatestattracker",
       "key": "damageDone",
-      "value": "468066"
+      "value": "473482"
     },
     {
       "plugin": "ultimatestattracker",
       "key": "damageReceived",
-      "value": "2874"
+      "value": "2970"
     },
     {
       "plugin": "ultimatestattracker",
@@ -156,37 +156,37 @@
     {
       "plugin": "ultimatestattracker",
       "key": "hpRegen",
-      "value": "2752"
+      "value": "2848"
     },
     {
       "plugin": "ultimatestattracker",
       "key": "hunterLampsUsed",
-      "value": "12"
+      "value": "13"
     },
     {
       "plugin": "ultimatestattracker",
       "key": "hunterLampXp",
-      "value": "6690"
+      "value": "7250"
     },
     {
       "plugin": "ultimatestattracker",
       "key": "implingsCaught",
-      "value": "135"
+      "value": "139"
     },
     {
       "plugin": "ultimatestattracker",
       "key": "itemsDropped",
-      "value": "212"
+      "value": "215"
     },
     {
       "plugin": "ultimatestattracker",
       "key": "itemsEquipped",
-      "value": "2"
+      "value": "3"
     },
     {
       "plugin": "ultimatestattracker",
       "key": "itemsExamined",
-      "value": "37"
+      "value": "39"
     },
     {
       "plugin": "ultimatestattracker",
@@ -196,12 +196,12 @@
     {
       "plugin": "ultimatestattracker",
       "key": "lampsUsed",
-      "value": "12"
+      "value": "13"
     },
     {
       "plugin": "ultimatestattracker",
       "key": "lampXp",
-      "value": "6690"
+      "value": "7250"
     },
     {
       "plugin": "ultimatestattracker",
@@ -211,7 +211,7 @@
     {
       "plugin": "ultimatestattracker",
       "key": "tilesRan",
-      "value": "137103"
+      "value": "140302"
     },
     {
       "plugin": "ultimatestattracker",
@@ -236,7 +236,7 @@
     {
       "plugin": "xpTracker",
       "key": "state",
-      "value": "{\"skills\":{\"ATTACK\":{\"s\":908292,\"br\":0,\"ar\":21100,\"t\":30853191},\"HITPOINTS\":{\"s\":4666240,\"br\":0,\"ar\":7001,\"t\":30853191},\"PRAYER\":{\"s\":1008153,\"br\":0,\"ar\":1769,\"t\":30851988},\"HUNTER\":{\"s\":191408,\"br\":0,\"ar\":80,\"t\":26876781},\"COOKING\":{\"s\":1810,\"br\":0,\"ar\":60,\"t\":2634413}},\"compactViewSkills\":[],\"overall\":{\"s\":19931479,\"br\":0,\"ar\":79528,\"t\":30853191}}"
+      "value": "{\"skills\":{\"ATTACK\":{\"s\":929432,\"br\":0,\"ar\":22284,\"t\":29289057},\"HITPOINTS\":{\"s\":4673255,\"br\":0,\"ar\":7393,\"t\":29289057},\"PRAYER\":{\"s\":1009922,\"br\":0,\"ar\":1876,\"t\":29242441},\"MAGIC\":{\"s\":15771,\"br\":0,\"ar\":62,\"t\":28085420},\"HUNTER\":{\"s\":191510,\"br\":0,\"ar\":624,\"t\":25811839}},\"compactViewSkills\":[],\"overall\":{\"s\":20013708,\"br\":0,\"ar\":32239,\"t\":29289057}}"
     }
   ],
   "changes": [
@@ -4593,6 +4593,167 @@
       "key": "state",
       "before": "{\"skills\":{\"ATTACK\":{\"s\":892584,\"br\":0,\"ar\":21100,\"t\":28154803},\"HITPOINTS\":{\"s\":4661029,\"br\":0,\"ar\":7001,\"t\":28154803},\"PRAYER\":{\"s\":1006838,\"br\":0,\"ar\":1769,\"t\":28153600},\"HUNTER\":{\"s\":191408,\"br\":0,\"ar\":80,\"t\":24178393}},\"compactViewSkills\":[],\"overall\":{\"s\":19931479,\"br\":0,\"ar\":59859,\"t\":28154803}}",
       "after": "{\"skills\":{\"ATTACK\":{\"s\":908292,\"br\":0,\"ar\":21100,\"t\":30853191},\"HITPOINTS\":{\"s\":4666240,\"br\":0,\"ar\":7001,\"t\":30853191},\"PRAYER\":{\"s\":1008153,\"br\":0,\"ar\":1769,\"t\":30851988},\"HUNTER\":{\"s\":191408,\"br\":0,\"ar\":80,\"t\":26876781},\"COOKING\":{\"s\":1810,\"br\":0,\"ar\":60,\"t\":2634413}},\"compactViewSkills\":[],\"overall\":{\"s\":19931479,\"br\":0,\"ar\":79528,\"t\":30853191}}"
+    },
+    {
+      "at": "2026-12-15T04:55:20.780476+00:00",
+      "plugin": "loottracker",
+      "key": "drops_NPC_Baby impling",
+      "before": "{\"type\":\"NPC\",\"name\":\"Baby impling\",\"kills\":41,\"first\":1747260531815,\"last\":1791489518907,\"drops\":[1759,2,1755,7,1733,3,1734,4,319,9,2347,9,1985,2,23182,3,1438,1,7170,2,401,1,1761,1]}",
+      "after": "{\"type\":\"NPC\",\"name\":\"Baby impling\",\"kills\":42,\"first\":1747260531815,\"last\":1797268523423,\"drops\":[1759,2,1755,7,1733,3,1734,5,319,9,2347,9,1985,2,23182,3,1438,1,7170,2,401,1,1761,1]}"
+    },
+    {
+      "at": "2026-12-15T04:55:20.780476+00:00",
+      "plugin": "loottracker",
+      "key": "drops_NPC_Black Guard",
+      "before": "{\"type\":\"NPC\",\"name\":\"Black Guard\",\"kills\":1,\"first\":1796143205857,\"last\":1796143205857,\"drops\":[526,1,438,1]}",
+      "after": "{\"type\":\"NPC\",\"name\":\"Black Guard\",\"kills\":2,\"first\":1796143205857,\"last\":1797268523423,\"drops\":[526,2,438,1,1265,1]}"
+    },
+    {
+      "at": "2026-12-15T04:55:20.780476+00:00",
+      "plugin": "loottracker",
+      "key": "drops_NPC_Dwarf",
+      "before": "{\"type\":\"NPC\",\"name\":\"Dwarf\",\"kills\":18458,\"first\":1710287111135,\"last\":1796935501823,\"drops\":[526,18458,440,607,438,452,1265,1867,2349,1015,995,40974,1139,568,2347,1401,2351,460,562,1076,1363,148,877,6200,23182,200,561,1086,436,441,453,261,1375,306,1619,11,1621,16,1623,30,1617,3,1462,5,987,2]}",
+      "after": "{\"type\":\"NPC\",\"name\":\"Dwarf\",\"kills\":18866,\"first\":1710287111135,\"last\":1797285033862,\"drops\":[526,18866,440,618,438,466,1265,1918,2349,1035,995,41660,1139,579,2347,1432,2351,473,562,1094,1363,150,877,6395,23182,202,561,1112,436,449,453,264,1375,309,1619,11,1621,17,1623,31,1617,3,1462,5,987,2]}"
+    },
+    {
+      "at": "2026-12-15T04:55:20.780476+00:00",
+      "plugin": "loottracker",
+      "key": "drops_NPC_Guard",
+      "before": "{\"type\":\"NPC\",\"name\":\"Guard\",\"kills\":53,\"first\":1792157370583,\"last\":1796934001010,\"drops\":[526,53]}",
+      "after": "{\"type\":\"NPC\",\"name\":\"Guard\",\"kills\":54,\"first\":1792157370583,\"last\":1797268523423,\"drops\":[526,54]}"
+    },
+    {
+      "at": "2026-12-15T04:55:20.780476+00:00",
+      "plugin": "loottracker",
+      "key": "drops_NPC_Imp",
+      "before": "{\"type\":\"NPC\",\"name\":\"Imp\",\"kills\":1963,\"first\":1710372627372,\"last\":1796913589380,\"drops\":[25766,1963,1949,32,1944,79,579,130,1472,77,1474,82,590,80,1759,115,753,57,1925,63,592,89,2146,56,2142,13,1965,30,1476,81,2307,26,1735,62,2138,67,1470,82,2311,63,2347,140,1933,21,1448,109,1929,27,434,60,1935,27,1931,27,877,130,1947,55,13453,68,1937,23,195,20,956,25,2309,15]}",
+      "after": "{\"type\":\"NPC\",\"name\":\"Imp\",\"kills\":1967,\"first\":1710372627372,\"last\":1797279030715,\"drops\":[25766,1967,1949,32,1944,79,579,131,1472,77,1474,82,590,80,1759,116,753,57,1925,63,592,89,2146,56,2142,13,1965,30,1476,81,2307,26,1735,62,2138,68,1470,82,2311,63,2347,141,1933,21,1448,109,1929,27,434,60,1935,27,1931,27,877,130,1947,55,13453,69,1937,23,195,20,956,25,2309,15]}"
+    },
+    {
+      "at": "2026-12-15T04:55:20.780476+00:00",
+      "plugin": "loottracker",
+      "key": "drops_NPC_Young impling",
+      "before": "{\"type\":\"NPC\",\"name\":\"Young impling\",\"kills\":61,\"first\":1747256929979,\"last\":1796509269957,\"drops\":[453,6,1353,11,361,10,7936,7,2293,8,7178,1,247,1,1539,25,1157,1,1901,4,2359,1,231,1,133,1,1777,2,23182,3,1523,2,2695,1]}",
+      "after": "{\"type\":\"NPC\",\"name\":\"Young impling\",\"kills\":64,\"first\":1747256929979,\"last\":1797279631019,\"drops\":[453,6,1353,11,361,10,7936,8,2293,8,7178,1,247,1,1539,30,1157,1,1901,4,2359,1,231,1,133,1,1777,2,23182,3,1523,2,2695,1,855,1]}"
+    },
+    {
+      "at": "2026-12-15T04:55:20.780476+00:00",
+      "plugin": "ultimatestattracker",
+      "key": "ashesScattered",
+      "before": "421",
+      "after": "425"
+    },
+    {
+      "at": "2026-12-15T04:55:20.780476+00:00",
+      "plugin": "ultimatestattracker",
+      "key": "attacksBlocked",
+      "before": "48177",
+      "after": "48755"
+    },
+    {
+      "at": "2026-12-15T04:55:20.780476+00:00",
+      "plugin": "ultimatestattracker",
+      "key": "attacksMissed",
+      "before": "6736",
+      "after": "6829"
+    },
+    {
+      "at": "2026-12-15T04:55:20.780476+00:00",
+      "plugin": "ultimatestattracker",
+      "key": "bonesBuried",
+      "before": "30543",
+      "after": "30951"
+    },
+    {
+      "at": "2026-12-15T04:55:20.780476+00:00",
+      "plugin": "ultimatestattracker",
+      "key": "damageDone",
+      "before": "468066",
+      "after": "473482"
+    },
+    {
+      "at": "2026-12-15T04:55:20.780476+00:00",
+      "plugin": "ultimatestattracker",
+      "key": "damageReceived",
+      "before": "2874",
+      "after": "2970"
+    },
+    {
+      "at": "2026-12-15T04:55:20.780476+00:00",
+      "plugin": "ultimatestattracker",
+      "key": "hpRegen",
+      "before": "2752",
+      "after": "2848"
+    },
+    {
+      "at": "2026-12-15T04:55:20.780476+00:00",
+      "plugin": "ultimatestattracker",
+      "key": "hunterLampsUsed",
+      "before": "12",
+      "after": "13"
+    },
+    {
+      "at": "2026-12-15T04:55:20.780476+00:00",
+      "plugin": "ultimatestattracker",
+      "key": "hunterLampXp",
+      "before": "6690",
+      "after": "7250"
+    },
+    {
+      "at": "2026-12-15T04:55:20.780476+00:00",
+      "plugin": "ultimatestattracker",
+      "key": "implingsCaught",
+      "before": "135",
+      "after": "139"
+    },
+    {
+      "at": "2026-12-15T04:55:20.780476+00:00",
+      "plugin": "ultimatestattracker",
+      "key": "itemsDropped",
+      "before": "212",
+      "after": "215"
+    },
+    {
+      "at": "2026-12-15T04:55:20.780476+00:00",
+      "plugin": "ultimatestattracker",
+      "key": "itemsEquipped",
+      "before": "2",
+      "after": "3"
+    },
+    {
+      "at": "2026-12-15T04:55:20.780476+00:00",
+      "plugin": "ultimatestattracker",
+      "key": "itemsExamined",
+      "before": "37",
+      "after": "39"
+    },
+    {
+      "at": "2026-12-15T04:55:20.780476+00:00",
+      "plugin": "ultimatestattracker",
+      "key": "lampsUsed",
+      "before": "12",
+      "after": "13"
+    },
+    {
+      "at": "2026-12-15T04:55:20.780476+00:00",
+      "plugin": "ultimatestattracker",
+      "key": "lampXp",
+      "before": "6690",
+      "after": "7250"
+    },
+    {
+      "at": "2026-12-15T04:55:20.780476+00:00",
+      "plugin": "ultimatestattracker",
+      "key": "tilesRan",
+      "before": "137103",
+      "after": "140302"
+    },
+    {
+      "at": "2026-12-15T04:55:20.780476+00:00",
+      "plugin": "xpTracker",
+      "key": "state",
+      "before": "{\"skills\":{\"ATTACK\":{\"s\":908292,\"br\":0,\"ar\":21100,\"t\":30853191},\"HITPOINTS\":{\"s\":4666240,\"br\":0,\"ar\":7001,\"t\":30853191},\"PRAYER\":{\"s\":1008153,\"br\":0,\"ar\":1769,\"t\":30851988},\"HUNTER\":{\"s\":191408,\"br\":0,\"ar\":80,\"t\":26876781},\"COOKING\":{\"s\":1810,\"br\":0,\"ar\":60,\"t\":2634413}},\"compactViewSkills\":[],\"overall\":{\"s\":19931479,\"br\":0,\"ar\":79528,\"t\":30853191}}",
+      "after": "{\"skills\":{\"ATTACK\":{\"s\":929432,\"br\":0,\"ar\":22284,\"t\":29289057},\"HITPOINTS\":{\"s\":4673255,\"br\":0,\"ar\":7393,\"t\":29289057},\"PRAYER\":{\"s\":1009922,\"br\":0,\"ar\":1876,\"t\":29242441},\"MAGIC\":{\"s\":15771,\"br\":0,\"ar\":62,\"t\":28085420},\"HUNTER\":{\"s\":191510,\"br\":0,\"ar\":624,\"t\":25811839}},\"compactViewSkills\":[],\"overall\":{\"s\":20013708,\"br\":0,\"ar\":32239,\"t\":29289057}}"
     }
   ]
 }
