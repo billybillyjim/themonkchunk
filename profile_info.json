@@ -1,7 +1,7 @@
 {
   "profile": "OXNNqtET",
   "baselineAt": "2026-09-30T20:09:22.981778+00:00",
-  "updatedAt": "2026-12-15T04:55:20.780476+00:00",
+  "updatedAt": "2026-12-16T04:55:20.905504+00:00",
   "entries": [
     {
       "plugin": "loottracker",
@@ -61,7 +61,7 @@
     {
       "plugin": "loottracker",
       "key": "drops_NPC_Monk",
-      "value": "{\"type\":\"NPC\",\"name\":\"Monk\",\"kills\":100000,\"first\":1710210904716,\"last\":1792694139463,\"drops\":[526,100000,946,1]}"
+      "value": "{\"type\":\"NPC\",\"name\":\"Monk\",\"kills\":100003,\"first\":1710210904716,\"last\":1797386438883,\"drops\":[526,100003,946,1]}"
     },
     {
       "plugin": "loottracker",
@@ -86,12 +86,12 @@
     {
       "plugin": "ultimatestattracker",
       "key": "attacksBlocked",
-      "value": "48755"
+      "value": "48760"
     },
     {
       "plugin": "ultimatestattracker",
       "key": "attacksMissed",
-      "value": "6829"
+      "value": "6831"
     },
     {
       "plugin": "ultimatestattracker",
@@ -111,7 +111,7 @@
     {
       "plugin": "ultimatestattracker",
       "key": "bonesBuried",
-      "value": "30951"
+      "value": "30954"
     },
     {
       "plugin": "ultimatestattracker",
@@ -131,7 +131,7 @@
     {
       "plugin": "ultimatestattracker",
       "key": "damageDone",
-      "value": "473482"
+      "value": "473513"
     },
     {
       "plugin": "ultimatestattracker",
@@ -181,7 +181,7 @@
     {
       "plugin": "ultimatestattracker",
       "key": "itemsEquipped",
-      "value": "3"
+      "value": "5"
     },
     {
       "plugin": "ultimatestattracker",
@@ -211,7 +211,7 @@
     {
       "plugin": "ultimatestattracker",
       "key": "tilesRan",
-      "value": "140302"
+      "value": "140386"
     },
     {
       "plugin": "ultimatestattracker",
@@ -236,7 +236,7 @@
     {
       "plugin": "xpTracker",
       "key": "state",
-      "value": "{\"skills\":{\"ATTACK\":{\"s\":929432,\"br\":0,\"ar\":22284,\"t\":29289057},\"HITPOINTS\":{\"s\":4673255,\"br\":0,\"ar\":7393,\"t\":29289057},\"PRAYER\":{\"s\":1009922,\"br\":0,\"ar\":1876,\"t\":29242441},\"MAGIC\":{\"s\":15771,\"br\":0,\"ar\":62,\"t\":28085420},\"HUNTER\":{\"s\":191510,\"br\":0,\"ar\":624,\"t\":25811839}},\"compactViewSkills\":[],\"overall\":{\"s\":20013708,\"br\":0,\"ar\":32239,\"t\":29289057}}"
+      "value": "{\"skills\":{\"ATTACK\":{\"s\":929432,\"br\":0,\"ar\":22508,\"t\":29386300},\"HITPOINTS\":{\"s\":4673255,\"br\":0,\"ar\":7467,\"t\":29386300},\"PRAYER\":{\"s\":1009922,\"br\":0,\"ar\":1889,\"t\":29339684},\"MAGIC\":{\"s\":15771,\"br\":0,\"ar\":62,\"t\":28182663},\"HUNTER\":{\"s\":191510,\"br\":0,\"ar\":624,\"t\":25909082}},\"compactViewSkills\":[],\"overall\":{\"s\":20013708,\"br\":0,\"ar\":32550,\"t\":29386300}}"
     }
   ],
   "changes": [
@@ -4754,6 +4754,62 @@
       "key": "state",
       "before": "{\"skills\":{\"ATTACK\":{\"s\":908292,\"br\":0,\"ar\":21100,\"t\":30853191},\"HITPOINTS\":{\"s\":4666240,\"br\":0,\"ar\":7001,\"t\":30853191},\"PRAYER\":{\"s\":1008153,\"br\":0,\"ar\":1769,\"t\":30851988},\"HUNTER\":{\"s\":191408,\"br\":0,\"ar\":80,\"t\":26876781},\"COOKING\":{\"s\":1810,\"br\":0,\"ar\":60,\"t\":2634413}},\"compactViewSkills\":[],\"overall\":{\"s\":19931479,\"br\":0,\"ar\":79528,\"t\":30853191}}",
       "after": "{\"skills\":{\"ATTACK\":{\"s\":929432,\"br\":0,\"ar\":22284,\"t\":29289057},\"HITPOINTS\":{\"s\":4673255,\"br\":0,\"ar\":7393,\"t\":29289057},\"PRAYER\":{\"s\":1009922,\"br\":0,\"ar\":1876,\"t\":29242441},\"MAGIC\":{\"s\":15771,\"br\":0,\"ar\":62,\"t\":28085420},\"HUNTER\":{\"s\":191510,\"br\":0,\"ar\":624,\"t\":25811839}},\"compactViewSkills\":[],\"overall\":{\"s\":20013708,\"br\":0,\"ar\":32239,\"t\":29289057}}"
+    },
+    {
+      "at": "2026-12-16T04:55:20.905504+00:00",
+      "plugin": "loottracker",
+      "key": "drops_NPC_Monk",
+      "before": "{\"type\":\"NPC\",\"name\":\"Monk\",\"kills\":100000,\"first\":1710210904716,\"last\":1792694139463,\"drops\":[526,100000,946,1]}",
+      "after": "{\"type\":\"NPC\",\"name\":\"Monk\",\"kills\":100003,\"first\":1710210904716,\"last\":1797386438883,\"drops\":[526,100003,946,1]}"
+    },
+    {
+      "at": "2026-12-16T04:55:20.905504+00:00",
+      "plugin": "ultimatestattracker",
+      "key": "attacksBlocked",
+      "before": "48755",
+      "after": "48760"
+    },
+    {
+      "at": "2026-12-16T04:55:20.905504+00:00",
+      "plugin": "ultimatestattracker",
+      "key": "attacksMissed",
+      "before": "6829",
+      "after": "6831"
+    },
+    {
+      "at": "2026-12-16T04:55:20.905504+00:00",
+      "plugin": "ultimatestattracker",
+      "key": "bonesBuried",
+      "before": "30951",
+      "after": "30954"
+    },
+    {
+      "at": "2026-12-16T04:55:20.905504+00:00",
+      "plugin": "ultimatestattracker",
+      "key": "damageDone",
+      "before": "473482",
+      "after": "473513"
+    },
+    {
+      "at": "2026-12-16T04:55:20.905504+00:00",
+      "plugin": "ultimatestattracker",
+      "key": "itemsEquipped",
+      "before": "3",
+      "after": "5"
+    },
+    {
+      "at": "2026-12-16T04:55:20.905504+00:00",
+      "plugin": "ultimatestattracker",
+      "key": "tilesRan",
+      "before": "140302",
+      "after": "140386"
+    },
+    {
+      "at": "2026-12-16T04:55:20.905504+00:00",
+      "plugin": "xpTracker",
+      "key": "state",
+      "before": "{\"skills\":{\"ATTACK\":{\"s\":929432,\"br\":0,\"ar\":22284,\"t\":29289057},\"HITPOINTS\":{\"s\":4673255,\"br\":0,\"ar\":7393,\"t\":29289057},\"PRAYER\":{\"s\":1009922,\"br\":0,\"ar\":1876,\"t\":29242441},\"MAGIC\":{\"s\":15771,\"br\":0,\"ar\":62,\"t\":28085420},\"HUNTER\":{\"s\":191510,\"br\":0,\"ar\":624,\"t\":25811839}},\"compactViewSkills\":[],\"overall\":{\"s\":20013708,\"br\":0,\"ar\":32239,\"t\":29289057}}",
+      "after": "{\"skills\":{\"ATTACK\":{\"s\":929432,\"br\":0,\"ar\":22508,\"t\":29386300},\"HITPOINTS\":{\"s\":4673255,\"br\":0,\"ar\":7467,\"t\":29386300},\"PRAYER\":{\"s\":1009922,\"br\":0,\"ar\":1889,\"t\":29339684},\"MAGIC\":{\"s\":15771,\"br\":0,\"ar\":62,\"t\":28182663},\"HUNTER\":{\"s\":191510,\"br\":0,\"ar\":624,\"t\":25909082}},\"compactViewSkills\":[],\"overall\":{\"s\":20013708,\"br\":0,\"ar\":32550,\"t\":29386300}}"
     }
   ]
 }
