@@ -1,7 +1,7 @@
 {
   "profile": "OXNNqtET",
   "baselineAt": "2026-09-30T20:09:22.981778+00:00",
-  "updatedAt": "2026-12-22T04:55:20.764718+00:00",
+  "updatedAt": "2026-12-23T04:55:21.049812+00:00",
   "entries": [
     {
       "plugin": "loottracker",
@@ -61,7 +61,7 @@
     {
       "plugin": "loottracker",
       "key": "drops_NPC_Monk",
-      "value": "{\"type\":\"NPC\",\"name\":\"Monk\",\"kills\":100003,\"first\":1710210904716,\"last\":1797386438883,\"drops\":[526,100003,946,1]}"
+      "value": "{\"type\":\"NPC\",\"name\":\"Monk\",\"kills\":100021,\"first\":1710210904716,\"last\":1797967837498,\"drops\":[526,100021,946,1]}"
     },
     {
       "plugin": "loottracker",
@@ -91,12 +91,12 @@
     {
       "plugin": "ultimatestattracker",
       "key": "attacksBlocked",
-      "value": "49419"
+      "value": "49470"
     },
     {
       "plugin": "ultimatestattracker",
       "key": "attacksMissed",
-      "value": "6925"
+      "value": "6928"
     },
     {
       "plugin": "ultimatestattracker",
@@ -116,7 +116,7 @@
     {
       "plugin": "ultimatestattracker",
       "key": "bonesBuried",
-      "value": "31394"
+      "value": "31412"
     },
     {
       "plugin": "ultimatestattracker",
@@ -136,17 +136,17 @@
     {
       "plugin": "ultimatestattracker",
       "key": "damageDone",
-      "value": "479546"
+      "value": "479818"
     },
     {
       "plugin": "ultimatestattracker",
       "key": "damageReceived",
-      "value": "3069"
+      "value": "3071"
     },
     {
       "plugin": "ultimatestattracker",
       "key": "doorsOpened",
-      "value": "4"
+      "value": "8"
     },
     {
       "plugin": "ultimatestattracker",
@@ -161,7 +161,7 @@
     {
       "plugin": "ultimatestattracker",
       "key": "hpRegen",
-      "value": "2950"
+      "value": "2951"
     },
     {
       "plugin": "ultimatestattracker",
@@ -186,7 +186,7 @@
     {
       "plugin": "ultimatestattracker",
       "key": "itemsEquipped",
-      "value": "6"
+      "value": "8"
     },
     {
       "plugin": "ultimatestattracker",
@@ -196,7 +196,7 @@
     {
       "plugin": "ultimatestattracker",
       "key": "laddersStairsClimbed",
-      "value": "1"
+      "value": "4"
     },
     {
       "plugin": "ultimatestattracker",
@@ -216,17 +216,17 @@
     {
       "plugin": "ultimatestattracker",
       "key": "tilesRan",
-      "value": "143362"
+      "value": "143946"
     },
     {
       "plugin": "ultimatestattracker",
       "key": "tilesWalked",
-      "value": "15860"
+      "value": "15916"
     },
     {
       "plugin": "ultimatestattracker",
       "key": "totalTeleports",
-      "value": "120"
+      "value": "122"
     },
     {
       "plugin": "ultimatestattracker",
@@ -241,7 +241,7 @@
     {
       "plugin": "xpTracker",
       "key": "state",
-      "value": "{\"skills\":{\"ATTACK\":{\"s\":968576,\"br\":0,\"ar\":10344,\"t\":28581614},\"HITPOINTS\":{\"s\":4686241,\"br\":0,\"ar\":3432,\"t\":28581614},\"HUNTER\":{\"s\":194425,\"br\":0,\"ar\":867,\"t\":28575439},\"PRAYER\":{\"s\":1013139,\"br\":0,\"ar\":815,\"t\":28566895}},\"compactViewSkills\":[],\"overall\":{\"s\":20072032,\"br\":0,\"ar\":15458,\"t\":28581614}}"
+      "value": "{\"skills\":{\"ATTACK\":{\"s\":968576,\"br\":0,\"ar\":11528,\"t\":37254245},\"HITPOINTS\":{\"s\":4686241,\"br\":0,\"ar\":3825,\"t\":37254245},\"HUNTER\":{\"s\":194425,\"br\":0,\"ar\":867,\"t\":37248070},\"PRAYER\":{\"s\":1013139,\"br\":0,\"ar\":896,\"t\":37239526},\"FISHING\":{\"s\":35110,\"br\":0,\"ar\":650,\"t\":4087012}},\"compactViewSkills\":[],\"overall\":{\"s\":20072032,\"br\":0,\"ar\":17766,\"t\":37254245}}"
     }
   ],
   "changes": [
@@ -5200,6 +5200,104 @@
       "key": "state",
       "before": "{\"skills\":{\"ATTACK\":{\"s\":954532,\"br\":0,\"ar\":14044,\"t\":29020549},\"HITPOINTS\":{\"s\":4681581,\"br\":0,\"ar\":4660,\"t\":29020549},\"PRAYER\":{\"s\":1012023,\"br\":0,\"ar\":1116,\"t\":28993569},\"HUNTER\":{\"s\":192694,\"br\":0,\"ar\":1731,\"t\":25568909}},\"compactViewSkills\":[],\"overall\":{\"s\":20050481,\"br\":0,\"ar\":21551,\"t\":29020549}}",
       "after": "{\"skills\":{\"ATTACK\":{\"s\":968576,\"br\":0,\"ar\":10344,\"t\":28581614},\"HITPOINTS\":{\"s\":4686241,\"br\":0,\"ar\":3432,\"t\":28581614},\"HUNTER\":{\"s\":194425,\"br\":0,\"ar\":867,\"t\":28575439},\"PRAYER\":{\"s\":1013139,\"br\":0,\"ar\":815,\"t\":28566895}},\"compactViewSkills\":[],\"overall\":{\"s\":20072032,\"br\":0,\"ar\":15458,\"t\":28581614}}"
+    },
+    {
+      "at": "2026-12-23T04:55:21.049812+00:00",
+      "plugin": "loottracker",
+      "key": "drops_NPC_Monk",
+      "before": "{\"type\":\"NPC\",\"name\":\"Monk\",\"kills\":100003,\"first\":1710210904716,\"last\":1797386438883,\"drops\":[526,100003,946,1]}",
+      "after": "{\"type\":\"NPC\",\"name\":\"Monk\",\"kills\":100021,\"first\":1710210904716,\"last\":1797967837498,\"drops\":[526,100021,946,1]}"
+    },
+    {
+      "at": "2026-12-23T04:55:21.049812+00:00",
+      "plugin": "ultimatestattracker",
+      "key": "attacksBlocked",
+      "before": "49419",
+      "after": "49470"
+    },
+    {
+      "at": "2026-12-23T04:55:21.049812+00:00",
+      "plugin": "ultimatestattracker",
+      "key": "attacksMissed",
+      "before": "6925",
+      "after": "6928"
+    },
+    {
+      "at": "2026-12-23T04:55:21.049812+00:00",
+      "plugin": "ultimatestattracker",
+      "key": "bonesBuried",
+      "before": "31394",
+      "after": "31412"
+    },
+    {
+      "at": "2026-12-23T04:55:21.049812+00:00",
+      "plugin": "ultimatestattracker",
+      "key": "damageDone",
+      "before": "479546",
+      "after": "479818"
+    },
+    {
+      "at": "2026-12-23T04:55:21.049812+00:00",
+      "plugin": "ultimatestattracker",
+      "key": "damageReceived",
+      "before": "3069",
+      "after": "3071"
+    },
+    {
+      "at": "2026-12-23T04:55:21.049812+00:00",
+      "plugin": "ultimatestattracker",
+      "key": "doorsOpened",
+      "before": "4",
+      "after": "8"
+    },
+    {
+      "at": "2026-12-23T04:55:21.049812+00:00",
+      "plugin": "ultimatestattracker",
+      "key": "hpRegen",
+      "before": "2950",
+      "after": "2951"
+    },
+    {
+      "at": "2026-12-23T04:55:21.049812+00:00",
+      "plugin": "ultimatestattracker",
+      "key": "itemsEquipped",
+      "before": "6",
+      "after": "8"
+    },
+    {
+      "at": "2026-12-23T04:55:21.049812+00:00",
+      "plugin": "ultimatestattracker",
+      "key": "laddersStairsClimbed",
+      "before": "1",
+      "after": "4"
+    },
+    {
+      "at": "2026-12-23T04:55:21.049812+00:00",
+      "plugin": "ultimatestattracker",
+      "key": "tilesRan",
+      "before": "143362",
+      "after": "143946"
+    },
+    {
+      "at": "2026-12-23T04:55:21.049812+00:00",
+      "plugin": "ultimatestattracker",
+      "key": "tilesWalked",
+      "before": "15860",
+      "after": "15916"
+    },
+    {
+      "at": "2026-12-23T04:55:21.049812+00:00",
+      "plugin": "ultimatestattracker",
+      "key": "totalTeleports",
+      "before": "120",
+      "after": "122"
+    },
+    {
+      "at": "2026-12-23T04:55:21.049812+00:00",
+      "plugin": "xpTracker",
+      "key": "state",
+      "before": "{\"skills\":{\"ATTACK\":{\"s\":968576,\"br\":0,\"ar\":10344,\"t\":28581614},\"HITPOINTS\":{\"s\":4686241,\"br\":0,\"ar\":3432,\"t\":28581614},\"HUNTER\":{\"s\":194425,\"br\":0,\"ar\":867,\"t\":28575439},\"PRAYER\":{\"s\":1013139,\"br\":0,\"ar\":815,\"t\":28566895}},\"compactViewSkills\":[],\"overall\":{\"s\":20072032,\"br\":0,\"ar\":15458,\"t\":28581614}}",
+      "after": "{\"skills\":{\"ATTACK\":{\"s\":968576,\"br\":0,\"ar\":11528,\"t\":37254245},\"HITPOINTS\":{\"s\":4686241,\"br\":0,\"ar\":3825,\"t\":37254245},\"HUNTER\":{\"s\":194425,\"br\":0,\"ar\":867,\"t\":37248070},\"PRAYER\":{\"s\":1013139,\"br\":0,\"ar\":896,\"t\":37239526},\"FISHING\":{\"s\":35110,\"br\":0,\"ar\":650,\"t\":4087012}},\"compactViewSkills\":[],\"overall\":{\"s\":20072032,\"br\":0,\"ar\":17766,\"t\":37254245}}"
     }
   ]
 }
