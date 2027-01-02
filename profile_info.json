@@ -1,7 +1,7 @@
 {
   "profile": "OXNNqtET",
   "baselineAt": "2026-09-30T20:09:22.981778+00:00",
-  "updatedAt": "2027-01-01T04:55:20.947334+00:00",
+  "updatedAt": "2027-01-02T04:55:20.870005+00:00",
   "entries": [
     {
       "plugin": "loottracker",
@@ -21,7 +21,7 @@
     {
       "plugin": "loottracker",
       "key": "drops_NPC_Dwarf",
-      "value": "{\"type\":\"NPC\",\"name\":\"Dwarf\",\"kills\":20768,\"first\":1710287111135,\"last\":1798767409970,\"drops\":[526,20768,440,678,438,515,1265,2117,2349,1139,995,45824,1139,644,2347,1578,2351,519,562,1218,1363,165,877,7111,23182,228,561,1222,436,489,453,283,1375,342,1619,12,1621,20,1623,36,1617,3,1462,5,987,2]}"
+      "value": "{\"type\":\"NPC\",\"name\":\"Dwarf\",\"kills\":20807,\"first\":1710287111135,\"last\":1798836427051,\"drops\":[526,20807,440,679,438,516,1265,2120,2349,1141,995,45914,1139,646,2347,1582,2351,519,562,1220,1363,167,877,7120,23182,228,561,1228,436,490,453,284,1375,343,1619,12,1621,20,1623,37,1617,3,1462,5,987,2]}"
     },
     {
       "plugin": "loottracker",
@@ -91,12 +91,12 @@
     {
       "plugin": "ultimatestattracker",
       "key": "attacksBlocked",
-      "value": "51841"
+      "value": "51899"
     },
     {
       "plugin": "ultimatestattracker",
       "key": "attacksMissed",
-      "value": "7293"
+      "value": "7298"
     },
     {
       "plugin": "ultimatestattracker",
@@ -116,7 +116,7 @@
     {
       "plugin": "ultimatestattracker",
       "key": "bonesBuried",
-      "value": "33003"
+      "value": "33040"
     },
     {
       "plugin": "ultimatestattracker",
@@ -136,12 +136,12 @@
     {
       "plugin": "ultimatestattracker",
       "key": "damageDone",
-      "value": "501354"
+      "value": "501859"
     },
     {
       "plugin": "ultimatestattracker",
       "key": "damageReceived",
-      "value": "3323"
+      "value": "3327"
     },
     {
       "plugin": "ultimatestattracker",
@@ -161,7 +161,7 @@
     {
       "plugin": "ultimatestattracker",
       "key": "hpRegen",
-      "value": "3201"
+      "value": "3205"
     },
     {
       "plugin": "ultimatestattracker",
@@ -216,7 +216,7 @@
     {
       "plugin": "ultimatestattracker",
       "key": "tilesRan",
-      "value": "155143"
+      "value": "155395"
     },
     {
       "plugin": "ultimatestattracker",
@@ -241,7 +241,7 @@
     {
       "plugin": "xpTracker",
       "key": "state",
-      "value": "{\"skills\":{\"ATTACK\":{\"s\":1049736,\"br\":0,\"ar\":26400,\"t\":20328268},\"HITPOINTS\":{\"s\":4713166,\"br\":0,\"ar\":8759,\"t\":20328268},\"PRAYER\":{\"s\":1019585,\"br\":0,\"ar\":2193,\"t\":20312322},\"HUNTER\":{\"s\":197674,\"br\":0,\"ar\":560,\"t\":7077641}},\"compactViewSkills\":[],\"overall\":{\"s\":20190462,\"br\":0,\"ar\":37912,\"t\":20328268}}"
+      "value": "{\"skills\":{\"ATTACK\":{\"s\":1076136,\"br\":0,\"ar\":2188,\"t\":11053244},\"HITPOINTS\":{\"s\":4721925,\"br\":0,\"ar\":726,\"t\":11053244},\"PRAYER\":{\"s\":1021778,\"br\":0,\"ar\":167,\"t\":10960961}},\"compactViewSkills\":[],\"overall\":{\"s\":20228374,\"br\":0,\"ar\":3081,\"t\":11053244}}"
     }
   ],
   "changes": [
@@ -5844,6 +5844,69 @@
       "key": "state",
       "before": "{\"skills\":{\"ATTACK\":{\"s\":1011752,\"br\":0,\"ar\":37984,\"t\":34868746},\"HITPOINTS\":{\"s\":4700565,\"br\":0,\"ar\":12601,\"t\":34868746},\"PRAYER\":{\"s\":1016452,\"br\":0,\"ar\":3133,\"t\":34790547},\"HUNTER\":{\"s\":195852,\"br\":0,\"ar\":1822,\"t\":34670720}},\"compactViewSkills\":[],\"overall\":{\"s\":20134922,\"br\":0,\"ar\":55540,\"t\":34868746}}",
       "after": "{\"skills\":{\"ATTACK\":{\"s\":1049736,\"br\":0,\"ar\":26400,\"t\":20328268},\"HITPOINTS\":{\"s\":4713166,\"br\":0,\"ar\":8759,\"t\":20328268},\"PRAYER\":{\"s\":1019585,\"br\":0,\"ar\":2193,\"t\":20312322},\"HUNTER\":{\"s\":197674,\"br\":0,\"ar\":560,\"t\":7077641}},\"compactViewSkills\":[],\"overall\":{\"s\":20190462,\"br\":0,\"ar\":37912,\"t\":20328268}}"
+    },
+    {
+      "at": "2027-01-02T04:55:20.870005+00:00",
+      "plugin": "loottracker",
+      "key": "drops_NPC_Dwarf",
+      "before": "{\"type\":\"NPC\",\"name\":\"Dwarf\",\"kills\":20768,\"first\":1710287111135,\"last\":1798767409970,\"drops\":[526,20768,440,678,438,515,1265,2117,2349,1139,995,45824,1139,644,2347,1578,2351,519,562,1218,1363,165,877,7111,23182,228,561,1222,436,489,453,283,1375,342,1619,12,1621,20,1623,36,1617,3,1462,5,987,2]}",
+      "after": "{\"type\":\"NPC\",\"name\":\"Dwarf\",\"kills\":20807,\"first\":1710287111135,\"last\":1798836427051,\"drops\":[526,20807,440,679,438,516,1265,2120,2349,1141,995,45914,1139,646,2347,1582,2351,519,562,1220,1363,167,877,7120,23182,228,561,1228,436,490,453,284,1375,343,1619,12,1621,20,1623,37,1617,3,1462,5,987,2]}"
+    },
+    {
+      "at": "2027-01-02T04:55:20.870005+00:00",
+      "plugin": "ultimatestattracker",
+      "key": "attacksBlocked",
+      "before": "51841",
+      "after": "51899"
+    },
+    {
+      "at": "2027-01-02T04:55:20.870005+00:00",
+      "plugin": "ultimatestattracker",
+      "key": "attacksMissed",
+      "before": "7293",
+      "after": "7298"
+    },
+    {
+      "at": "2027-01-02T04:55:20.870005+00:00",
+      "plugin": "ultimatestattracker",
+      "key": "bonesBuried",
+      "before": "33003",
+      "after": "33040"
+    },
+    {
+      "at": "2027-01-02T04:55:20.870005+00:00",
+      "plugin": "ultimatestattracker",
+      "key": "damageDone",
+      "before": "501354",
+      "after": "501859"
+    },
+    {
+      "at": "2027-01-02T04:55:20.870005+00:00",
+      "plugin": "ultimatestattracker",
+      "key": "damageReceived",
+      "before": "3323",
+      "after": "3327"
+    },
+    {
+      "at": "2027-01-02T04:55:20.870005+00:00",
+      "plugin": "ultimatestattracker",
+      "key": "hpRegen",
+      "before": "3201",
+      "after": "3205"
+    },
+    {
+      "at": "2027-01-02T04:55:20.870005+00:00",
+      "plugin": "ultimatestattracker",
+      "key": "tilesRan",
+      "before": "155143",
+      "after": "155395"
+    },
+    {
+      "at": "2027-01-02T04:55:20.870005+00:00",
+      "plugin": "xpTracker",
+      "key": "state",
+      "before": "{\"skills\":{\"ATTACK\":{\"s\":1049736,\"br\":0,\"ar\":26400,\"t\":20328268},\"HITPOINTS\":{\"s\":4713166,\"br\":0,\"ar\":8759,\"t\":20328268},\"PRAYER\":{\"s\":1019585,\"br\":0,\"ar\":2193,\"t\":20312322},\"HUNTER\":{\"s\":197674,\"br\":0,\"ar\":560,\"t\":7077641}},\"compactViewSkills\":[],\"overall\":{\"s\":20190462,\"br\":0,\"ar\":37912,\"t\":20328268}}",
+      "after": "{\"skills\":{\"ATTACK\":{\"s\":1076136,\"br\":0,\"ar\":2188,\"t\":11053244},\"HITPOINTS\":{\"s\":4721925,\"br\":0,\"ar\":726,\"t\":11053244},\"PRAYER\":{\"s\":1021778,\"br\":0,\"ar\":167,\"t\":10960961}},\"compactViewSkills\":[],\"overall\":{\"s\":20228374,\"br\":0,\"ar\":3081,\"t\":11053244}}"
     }
   ]
 }
